@@ -1,0 +1,8 @@
+buildVariable: false
+removeOutlineOverlaps: false
+productionNames: false
+autohintTTF: false
+sources:
+  - Lekton-Bold.glyphs
+  - Lekton-Italic.glyphs
+  - Lekton-Regular.glyphs
